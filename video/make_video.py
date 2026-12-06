@@ -451,7 +451,7 @@ def scene_close(f, t, d):
     box(f, 960 - tw / 2, 700, tw, 78, 39, fill=BLUE + (255,), a=e)
     text(f, 960, 738, "Try it on your messiest folder today", font(34, "b"), WHITE, e)
     g = ease(seg(t, 7.0, 7.7))
-    text(f, 960, 880, "Created by Ashok Kumar V", font(30), MUTED, g)
+    text(f, 960, 880, "Created by Ashok Kumar Venkatesan", font(30), MUTED, g)
 
 SCENES = [(scene_hook, 6.6), (scene_intro, 5.4), (scene_select, 4.6), (scene_analyze, 14.6),
           (scene_organize, 10.2), (scene_undo, 8.2), (scene_safety, 8.0), (scene_close, 10.0)]

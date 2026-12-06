@@ -1,5 +1,5 @@
 NeatDesk 1.0 - Smart File Organizer for Windows
-Created by Ashok Kumar V
+Created by Ashok Kumar Venkatesan
 ================================================
 
 WHAT IT DOES
@@ -51,4 +51,4 @@ GOOD TO KNOW
 
 FEEDBACK
   Send grouping results that look wrong (a screenshot of the preview is ideal)
-  to Ashok Kumar V.
+  to Ashok Kumar Venkatesan.
