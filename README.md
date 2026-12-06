@@ -2,7 +2,7 @@
 
 **A tidy folder in three clicks.** NeatDesk is a small app for **macOS and Windows** that sorts a messy Desktop, Downloads folder or project share into clearly named folders, and can put everything back with one click.
 
-Created by Ashok Kumar V.
+Created by Ashok Kumar Venkatesan.
 
 ![NeatDesk on macOS: every file, where it goes, and why](docs/images/preview-mac.png)
 
@@ -114,4 +114,4 @@ If a grouping looks wrong, [open an issue](../../issues) with a screenshot of th
 
 ## License
 
-[MIT](LICENSE) © 2026 Ashok Kumar V
+[MIT](LICENSE) © 2026 Ashok Kumar Venkatesan
