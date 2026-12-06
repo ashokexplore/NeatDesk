@@ -1,5 +1,5 @@
 NeatDesk 1.0 - Smart File Organizer for macOS
-Created by Ashok Kumar Venkatesan
+Created by Ashok Kumar V
 =============================================
 
 WHAT IT DOES

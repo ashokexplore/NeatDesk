@@ -29,7 +29,7 @@
     <key>NSPrincipalClass</key>
     <string>NSApplication</string>
     <key>NSHumanReadableCopyright</key>
-    <string>© 2026 Ashok Kumar Venkatesan. MIT License.</string>
+    <string>© 2026 Ashok Kumar V. MIT License.</string>
     <key>NSDesktopFolderUsageDescription</key>
     <string>NeatDesk organizes the folders you choose, such as your Desktop.</string>
     <key>NSDocumentsFolderUsageDescription</key>

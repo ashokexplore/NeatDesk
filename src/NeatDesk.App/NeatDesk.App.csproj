@@ -12,9 +12,9 @@
     <RootNamespace>NeatDesk.App</RootNamespace>
     <Version>1.0.0</Version>
     <Product>NeatDesk</Product>
-    <Authors>Ashok Kumar Venkatesan</Authors>
-    <Company>Ashok Kumar Venkatesan</Company>
-    <Copyright>© 2026 Ashok Kumar Venkatesan</Copyright>
+    <Authors>Ashok Kumar V</Authors>
+    <Company>Ashok Kumar V</Company>
+    <Copyright>© 2026 Ashok Kumar V</Copyright>
     <Description>NeatDesk - smart file organizer for Windows. Preview, organize by subject, full undo.</Description>
     <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
   </PropertyGroup>
